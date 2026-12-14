@@ -1,0 +1,18 @@
+[project]
+name = "gunamajor"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit",
+    "python-dotenv",
+    "PyPDF2",
+    "langchain",
+    "langchain-google-genai",
+    "langchain-community",
+    "langchain-classic",
+    "langchain-openai",
+    "langchain-text-splitters",
+    "faiss-cpu"
+]
